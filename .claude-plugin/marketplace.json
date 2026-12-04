@@ -1,0 +1,13 @@
+{
+  "name": "session-toolkit",
+  "owner": {
+    "name": "Session Toolkit"
+  },
+  "plugins": [
+    {
+      "name": "session",
+      "source": "./plugins/session"
+    }
+  ],
+  "description": "Project-independent workflow plugins for Codex and Claude Code."
+}

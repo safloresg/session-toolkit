@@ -1,0 +1,9 @@
+{
+  "name": "session",
+  "version": "0.1.0",
+  "description": "Show the current session's work, decisions and integration status on demand.",
+  "author": {
+    "name": "Session Toolkit contributors"
+  },
+  "license": "MIT"
+}
