@@ -1,6 +1,6 @@
 {
   "name": "session",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Show the current session's work, decisions and integration status on demand.",
   "skills": "./skills/",
   "author": {

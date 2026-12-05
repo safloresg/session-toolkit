@@ -26,6 +26,10 @@ Open a fresh Claude Code session and enter `/session:summary`.
 
 The summary uses the current conversation and available workspace evidence. You can invoke it again after a decision, a review, or a change of scope. Each host installs the plugin separately.
 
+## Review in Emacs
+
+If your terminal opens file links in a sidebar and you prefer Emacs, ask for local paths as plain text. After the summary, say “open this worktree in Magit” to launch Emacs on the desktop. This workflow does not require a URL handler.
+
 ## License
 
 [MIT](LICENSE)
